@@ -67,7 +67,7 @@ export default function (eleventyConfig: EleventyConfig) {
   });
 
   // Static assets — .eleventyignore handles template exclusion, config just copies
-  for (const dir of ["css", "images", "scripts", "font", "stuff", "flash", "construction"]) {
+  for (const dir of ["css", "images", "scripts", "font", "stuff", "flash"]) {
     eleventyConfig.addPassthroughCopy(dir);
     eleventyConfig.addWatchTarget(dir);
   }
